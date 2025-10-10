@@ -1,1 +1,1 @@
-This is test file
+today is Friday
